@@ -1,6 +1,6 @@
 # ⚡ Real-Time Code Editor
 
-![Real-Time Code Editor Demo](./docx/Real time collaborative editor GIF.mp4)
+![Real-Time Code Editor Demo](./docx/RealtimecollaborativeeditorGIF-ezgif.com-video-to-gif-converter.gif)
 
 A production-grade collaborative code editor where multiple developers can write, run, and share code together — in real time.
 
