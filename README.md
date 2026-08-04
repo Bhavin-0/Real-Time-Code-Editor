@@ -1,5 +1,7 @@
 # ⚡ Real-Time Code Editor
 
+![Real-Time Code Editor Demo](./docs/Real time collaborative editor GIF.mp4)
+
 A production-grade collaborative code editor where multiple developers can write, run, and share code together — in real time.
 
 Built with **React + Monaco Editor** on the frontend, **Spring Boot + STOMP WebSockets** for collaboration, and a **Node.js Docker-based execution service** to safely run code in isolated environments.
