@@ -245,7 +245,7 @@ Quick start for contributors:
 - **Node.js** >= 18.x and **npm** >= 9.x (frontend + execution service)
 - **Java JDK** 17 and **Maven** 3.8+ (Spring Boot collaboration server)
 - **Docker** 24+ running locally — required by the execution service to sandbox code
-- Copy `.env.example` to `.env` in each service directory before starting
+- Copy `frontend/.env.example` to `frontend/.env` before starting the frontend.
 - Start order: collaboration server → execution service → frontend
 
 - Collaboration uses full-document replacement sync (not OT/CRDT) — concurrent edits may cause cursor jumps
