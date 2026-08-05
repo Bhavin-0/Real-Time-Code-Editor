@@ -240,6 +240,14 @@ Quick start for contributors:
 
 ## ⚠️ Known Limitations
 
+### Prerequisites (verified on a clean machine)
+
+- **Node.js** >= 18.x and **npm** >= 9.x (frontend + execution service)
+- **Java JDK** 17 and **Maven** 3.8+ (Spring Boot collaboration server)
+- **Docker** 24+ running locally — required by the execution service to sandbox code
+- Copy `.env.example` to `.env` in each service directory before starting
+- Start order: collaboration server → execution service → frontend
+
 - Collaboration uses full-document replacement sync (not OT/CRDT) — concurrent edits may cause cursor jumps
 - Execution service currently supports JavaScript/Node only
 - No authentication; room membership is client-generated
