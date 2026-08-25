@@ -62,13 +62,13 @@ export type RoomBroadcast =
     };
 
 export function getSocketUrl(): string {
-  const baseUrl = import.meta.env.VITE_WS_BASE || 'http://localhost:8080';
+  const baseUrl = import.meta.env.VITE_WS_BASE || (import.meta.env.VITE_EXECUTION_HTTP || import.meta.env.VITE_API_BASE || "http://localhost:8080");
   const trimmed = baseUrl.replace(/\/$/, '');
   return trimmed.replace(/^http/, 'ws');
 }
 
 export function getHttpBaseUrl(): string {
-  const baseUrl = import.meta.env.VITE_WS_BASE || 'http://localhost:8080';
+  const baseUrl = import.meta.env.VITE_WS_BASE || (import.meta.env.VITE_EXECUTION_HTTP || import.meta.env.VITE_API_BASE || "http://localhost:8080");
   return baseUrl.replace(/\/$/, '');
 }
 
